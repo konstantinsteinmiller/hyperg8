@@ -1,7 +1,7 @@
 import { computed, ref } from 'vue'
 
 export type ModalKey = 'privacy' | 'impressum' | null
-export type PrivacyVariant = 'default' | 'chaos-arena-en' | 'chaos-arena-de' | 'battlecross-en' | 'battlecross-de'
+export type PrivacyVariant = 'default' | 'chaos-arena-en' | 'chaos-arena-de' | 'battlecross-en' | 'battlecross-de' | 'megadroid-en' | 'megadroid-de'
 
 const active = ref<ModalKey>(null)
 const privacyVariant = ref<PrivacyVariant>('default')

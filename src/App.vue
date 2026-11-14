@@ -40,6 +40,8 @@ const QUERY_TO_MODAL: Record<string, Target> = {
   'chaos-arena-privacy-policy-de': { modal: 'privacy', variant: 'chaos-arena-de' },
   'battlecross-privacy-policy-en': { modal: 'privacy', variant: 'battlecross-en' },
   'battlecross-privacy-policy-de': { modal: 'privacy', variant: 'battlecross-de' },
+  'megadroid-privacy-policy-en': { modal: 'privacy', variant: 'megadroid-en' },
+  'megadroid-privacy-policy-de': { modal: 'privacy', variant: 'megadroid-de' },
   'imprint': { modal: 'impressum' },
 }
 

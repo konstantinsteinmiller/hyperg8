@@ -22,6 +22,8 @@ import chaosArenaEnMd from '@/assets/documentation/rights/chaos-arena-privacy-po
 import chaosArenaDeMd from '@/assets/documentation/rights/chaos-arena-privacy-policy-de.md?raw'
 import battlecrossEnMd from '@/assets/documentation/rights/battlecross-privacy-policy-en.md?raw'
 import battlecrossDeMd from '@/assets/documentation/rights/battlecross-privacy-policy-de.md?raw'
+import megadroidEnMd from '@/assets/documentation/rights/megadroid-privacy-policy-en.md?raw'
+import megadroidDeMd from '@/assets/documentation/rights/megadroid-privacy-policy-de.md?raw'
 
 const { privacyVariant } = useModals()
 
@@ -31,6 +33,8 @@ const source = computed(() => {
     case 'chaos-arena-de': return chaosArenaDeMd
     case 'battlecross-en': return battlecrossEnMd
     case 'battlecross-de': return battlecrossDeMd
+    case 'megadroid-en': return megadroidEnMd
+    case 'megadroid-de': return megadroidDeMd
     default: return privacyMd
   }
 })
