@@ -94,6 +94,7 @@ export const games: GameDef[] = [
     aliases: ['Mega Droid', 'Mega Man', 'Mega Android', 'MegaDroid'],
     accent: ['#00d4ff', '#a259ff'],
     platforms: [
+      {platform: 'wavedash', url: 'https://wavedash.com/games/mega-droid'},
       {platform: 'playgama', url: 'https://playgama.com/game/mega-droid?clid=p_7ab79d29-c32e-4ace-bbe6-1d42ece7c5bb'},
       {platform: 'youtube', url: 'https://www.youtube.com/playables/UgkxorjaigG47LgUlJBIiQxuDxiXhQRoh5IF'},
       {platform: 'poki', upcoming: true, url: '/mega-droid'},
@@ -146,6 +147,7 @@ export const games: GameDef[] = [
     aliases: ['Merge Idle War', 'Mergeidlewar', 'Merge war', 'merge-idle-war'],
     accent: ['#ff595f', '#00d4ff'],
     platforms: [
+      {platform: 'wavedash', url: 'https://wavedash.com/games/merge-idle-war'},
       {platform: 'crazygames', url: 'https://www.crazygames.com/game/merge-idle-war'},
       {platform: 'youtube', url: 'https://youtube.com/playables/Ugkx5U9uSawgcC6iO0-fXaSSdePb0_w33lZP?si=0luFwm3b4PjQG6BY'},
       {platform: 'playgama', url: 'https://playgama.com/game/merge-idle-war?clid=p_7ab79d29-c32e-4ace-bbe6-1d42ece7c5bb'},
