@@ -95,6 +95,7 @@ export const games: GameDef[] = [
     accent: ['#00d4ff', '#a259ff'],
     platforms: [
       {platform: 'playgama', url: 'https://playgama.com/game/mega-droid?clid=p_7ab79d29-c32e-4ace-bbe6-1d42ece7c5bb'},
+      {platform: 'youtube', url: 'https://www.youtube.com/playables/UgkxorjaigG47LgUlJBIiQxuDxiXhQRoh5IF'},
       {platform: 'poki', upcoming: true, url: '/mega-droid'},
       {platform: 'crazygames', upcoming: true, url: ''},
       // {platform: 'gamemonetize', url: ''},
@@ -120,6 +121,22 @@ export const games: GameDef[] = [
     windowsPurchase: {enabled: false},
   },
   {
+    id: 'trials-of-faith',
+    title: 'Trials of Faith',
+    tagline: `Roll, keep and re-roll your dice, cast Egyptian god stones and beat the guardians of the Duat to win their dice and their gods.`,
+    description:
+      `Trials of Faith is a dice duel across the underworld of ancient Egypt, the duat. Roll six dice, keep the best, and lock them in: axes smash helms, arrows pierce shields, golden faces buy faith. Seal a god stone to turn the round with powerful god wonders. Win each guardian's dice set and god stone, build your own loadout, and climb sixteen trials from the Reed Marsh to the Weighing of the Heart. Every opponent plays differently, every duel takes about three minutes.`,
+    genres: ['Board', 'Strategy', 'Tactical', 'Dice'],
+    aliases: ['Trials', 'faith', 'trials-of-faith', 'faithtrials'],
+    accent: ['rgba(161,225,255,0.66)', 'rgba(225,218,26,0.81)'],
+    platforms: [
+      { platform: 'wavedash', url: 'https://wavedash.com/games/trials-of-faith' },
+      {platform: 'crazygames', upcoming: true, url: ''},
+      {platform: 'playgama', upcoming: true, url: ''},
+    ],
+    windowsPurchase: {enabled: false},
+  },
+  {
     id: 'merge-idle-war',
     title: 'Merge Idle War',
     tagline: `Merge elemental units into a 20-tier army and crush endless enemy waves. Combos, fever gold rushes, meteor storms — the war never stops!`,
@@ -130,6 +147,7 @@ export const games: GameDef[] = [
     accent: ['#ff595f', '#00d4ff'],
     platforms: [
       {platform: 'crazygames', url: 'https://www.crazygames.com/game/merge-idle-war'},
+      {platform: 'youtube', url: 'https://youtube.com/playables/Ugkx5U9uSawgcC6iO0-fXaSSdePb0_w33lZP?si=0luFwm3b4PjQG6BY'},
       {platform: 'playgama', url: 'https://playgama.com/game/merge-idle-war?clid=p_7ab79d29-c32e-4ace-bbe6-1d42ece7c5bb'},
     ],
     windowsPurchase: {enabled: false},
@@ -200,11 +218,21 @@ A gesture-driven magic duel arises. Draw a triangle for fire, a wave for wind, a
     aliases: ['Athel Fold'],
     accent: ['rgba(203,255,161,0.66)', '#a259ff'],
     platforms: [
-      {platform: 'poki', upcoming: true, url: '/aethel-fold'},
-      // {platform: 'playgama', url: 'https://playgama.ai/play/dmomdzpkds'},
-      // {platform: 'gamemonetize', url: 'https://uncached.gamemonetize.co/crvt23bbv3zouz2yvv9aktx282cpvn6p/#/'},
-      // {platform: 'crazygames', upcoming: true, url: 'https://www.crazygames.com/game/survivalist'},
-      // { platform: 'wavedash', url: 'https://wavedash.com/games/survivalist' },
+      { platform: 'wavedash', url: 'https://wavedash.com/games/aethel-fold' },
+    ],
+    windowsPurchase: {enabled: false},
+  },
+  {
+    id: 'merge-golf-army',
+    title: 'Merge Golf Army',
+    tagline: `Pull back, shoot and merge your army into stronger tiers. Sink the flag tier to open the next area of an endless mini golf course!`,
+    description:
+      `Merge Golf Army is mini golf played like pool, where the balls are your soldiers. Pull back and shoot: two identical units that collide merge into a stronger one. Sink the tier shown on the gold flag to open the gate to the next area. Every unit you sink marches into battle at the top of the screen and fights enemy waves on its own. Chain merges, beat boss gates, discover 200 unique units and see how far your army can go!`,
+    genres: ['Skill', 'Arcade', 'Casual', 'Merge', 'Golf'],
+    aliases: ['MergeGolfArmy', 'MergeGolf', 'Golf', 'merge-golf-army'],
+    accent: ['#ff595f', '#00d4ff'],
+    platforms: [
+      { platform: 'wavedash', url: 'https://wavedash.com/games/merge-golf-army' },
     ],
     windowsPurchase: {enabled: false},
   },
