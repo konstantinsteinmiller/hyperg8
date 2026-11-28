@@ -12,18 +12,28 @@ darauf keinen Zugriff. Wenn Sie die App löschen, werden die lokalen Daten mit e
 
 ### 3. Online-Bestenliste
 
-Wenn Sie online spielen, sendet das Spiel Ihren Punktestand, den von Ihnen gewählten Spitznamen und eine vom Spiel
-zufällig erzeugte Spieler-ID an unseren Bestenlisten-Server (gehostet bei Cloudflare). Die Spieler-ID ist nicht mit
-Ihrem Namen, Ihrer E-Mail-Adresse, Ihrem Gerät oder einem Konto verknüpft. Eine IP-Adresse speichern wir für die
-Bestenliste nicht über das technisch beim Hosting Übliche hinaus. Verwenden Sie bitte nicht Ihren echten Namen als
-Spitznamen.
+Wenn Sie online spielen, sendet das Spiel Ihren Punktestand, einen Spielernamen und eine zufällige Spieler-ID an unseren
+Bestenlisten-Server (gehostet bei Cloudflare). Spielername und Spieler-ID werden beide vom Spiel erzeugt: Sie geben nie
+einen Namen ein, und das Spiel liest weder Ihren eigenen Namen noch Ihre E-Mail-Adresse, Ihre Kontakte oder ein Konto
+aus. Die Spieler-ID ist nicht mit Ihnen oder Ihrem Gerät verknüpft. Eine IP-Adresse speichern wir für die Bestenliste
+nicht über das technisch beim Hosting Übliche hinaus.
 
 ### 4. Werbung
 
 Mega Droid ist kostenlos und zeigt Werbung (Videos mit Belohnung und Interstitials) über Unity LevelPlay, das
-Werbenetzwerke wie Google AdMob, Unity Ads und ironSource vermittelt. Zur Auslieferung können diese Anbieter die
-Werbe-ID Ihres Geräts, die IP-Adresse, Geräte- und App-Informationen sowie Daten zur Interaktion mit Anzeigen erheben
-und verarbeiten, um Anzeigen auszuspielen und zu messen. Mega Droid richtet sich nicht an Kinder.
+Werbenetzwerke wie Google AdMob, Unity Ads und ironSource vermittelt. Zur Auslieferung können diese Anbieter die folgenden Daten
+erheben und verarbeiten, um Anzeigen auszuspielen, zu begrenzen und zu messen, Betrug zu verhindern und ihre Dienste
+am Laufen zu halten. Wir erhalten diese Daten nicht, und sie sind nicht mit Ihrem Namen oder einem Konto verknüpft:
+
+- **Geräte-Kennungen:** die Werbe-ID (nur wenn Sie sie in den Geräteeinstellungen zulassen; Mega Droid zeigt nie die
+  Tracking-Abfrage von iOS) oder eine Hersteller-Kennung sowie Geräte- und App-Informationen wie Gerätemodell,
+  Betriebssystem und Sprache.
+- **Ungefährer Standort:** aus Ihrer IP-Adresse abgeleitet (Land- oder Stadtebene, nie GPS).
+- **Werbe- und Nutzungsdaten:** welche Anzeigen gezeigt, angetippt oder angesehen wurden und wie Sie rund um sie mit der
+  App interagiert haben.
+- **Diagnose:** Absturz- und Leistungsdaten der Werbe-Software.
+
+Mega Droid richtet sich nicht an Kinder.
 
 - **Einwilligung:** Wo es gesetzlich erforderlich ist (zum Beispiel im EWR, im Vereinigten Königreich und in der
   Schweiz), fragt das Spiel vor dem Laden von Werbung über das Einwilligungsformular von Google nach Ihrer Zustimmung.
@@ -36,8 +46,9 @@ und verarbeiten, um Anzeigen auszuspielen und zu messen. Mega Droid richtet sich
 
 ### 5. Was wir nicht erheben
 
-Wir verwenden keine Analyse-Tools wie Google Analytics oder Firebase, verlangen kein Konto und greifen nicht auf
-Kontakte, Fotos, Kamera, Mikrofon oder Standort zu.
+Wir verwenden keine Analyse-Tools wie Google Analytics oder Firebase, verlangen kein Konto, fragen nicht nach Ihrem Namen und greifen nicht auf
+Kontakte, Fotos, Kamera, Mikrofon oder den genauen Standort zu. Außer den Werbeanbietern in Abschnitt 4 erhält niemand
+Daten aus dem Spiel, und wir verfolgen Sie nicht über Apps oder Websites anderer Unternehmen hinweg.
 
 ### 6. Kinder
 
@@ -48,7 +59,7 @@ ihnen. Wenn Sie glauben, dass ein Kind personenbezogene Daten übermittelt hat, 
 
 Nach der DSGVO haben Sie das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung und Übertragbarkeit Ihrer Daten,
 auf Widerspruch gegen die Verarbeitung und auf jederzeitigen Widerruf einer Einwilligung. Da wir keine Kontodaten
-speichern, können wir höchstens einen Bestenlisten-Eintrag finden; senden Sie uns Ihren Spitznamen, und wir löschen ihn
+speichern, können wir höchstens einen Bestenlisten-Eintrag finden; senden Sie uns den dort angezeigten Spielernamen, und wir löschen ihn
 auf Wunsch. Sie können sich außerdem bei Ihrer Datenschutzbehörde beschweren.
 
 ### 8. Kontakt
