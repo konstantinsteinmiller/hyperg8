@@ -90,6 +90,18 @@ placeholder if the image is missing.
 
 ---
 
+## Analytics
+
+Google Analytics 4 loads only after a visitor accepts the cookie badge, and never on localhost.
+
+- **Measurement ID**: `analytics.measurementId` in `src/data/company.ts`. Empty switches badge and tracking off.
+- **Events**: `game_view` and `link_click`, see `src/use/useAnalytics.ts`. A new event parameter also has to be
+  registered in GA under *Admin → Custom definitions*, or reports cannot show it.
+- **Email report**: `scripts/analytics-report/` runs as a Google Apps Script in the studio's Google account and mails
+  the month so far on the 1st and the 15th. It is not deployed from here: after an edit, paste it into the script editor.
+
+---
+
 ## Deployment
 
 ### GitHub Pages

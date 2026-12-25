@@ -2,6 +2,7 @@
 article.game-card(
   ref="root"
   :id="`game-${game.id}`"
+  :data-game-id="game.id"
   :style="cssVars"
   @mousemove="onMove"
   @mouseleave="onLeave"
@@ -58,6 +59,7 @@ import { computed, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { promotionImage, type GameDef, type GameLink } from '@/data/games'
 import useReveal from '@/use/useReveal'
+import { useGameView } from '@/use/useAnalytics'
 import PlatformButton from '@/components/PlatformButton.vue'
 
 const props = defineProps<{ game: GameDef }>()
@@ -75,6 +77,7 @@ const onImageError = () => {
 }
 
 useReveal(root, 0.12)
+useGameView(root, props.game.id)
 
 const cssVars = computed(() => ({
   '--accent-a': props.game.accent[0],

@@ -12,6 +12,14 @@ export const payments = {
   privacyHref: '#privacy',
 }
 
+/**
+ * Google Analytics 4. Loads only after the visitor accepted the cookie badge,
+ * and never on localhost. An empty id switches badge and tracking off.
+ */
+export const analytics = {
+  measurementId: 'G-G2LT336HKV' as string,
+}
+
 export const company = {
   name: 'hyperg8',
   legalName: 'hyperg8',

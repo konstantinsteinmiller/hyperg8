@@ -20,6 +20,7 @@ footer#contact.footer
       h4 {{ $t('footer.legal') }}
       button.footer__link(@click="modals.open('impressum')") {{ $t('footer.impressum') }}
       button.footer__link(@click="modals.open('privacy')") {{ $t('footer.privacy') }}
+      button.footer__link(v-if="analyticsAvailable" @click="consent.reopen") {{ $t('footer.cookies') }}
   .footer__base
     span {{ $t('footer.rights', { year, name: company.legalName }) }}
     span.footer__sub {{ $t('footer.sub', { location: company.location }) }}
@@ -29,8 +30,11 @@ footer#contact.footer
 import { computed } from 'vue'
 import { company } from '@/data/company'
 import useModals from '@/use/useModals'
+import { useAnalyticsConsent } from '@/use/useConsent'
+import { analyticsAvailable } from '@/use/useAnalytics'
 
 const modals = useModals()
+const consent = useAnalyticsConsent()
 const year = computed(() => new Date().getFullYear())
 </script>
 

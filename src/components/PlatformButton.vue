@@ -5,6 +5,7 @@ component.platform-btn(
   :href="link.upcoming ? undefined : link.url"
   :target="link.upcoming ? undefined : '_blank'"
   :rel="link.upcoming ? undefined : 'noopener noreferrer'"
+  :data-game-platform="link.platform"
   :aria-disabled="link.upcoming ? 'true' : undefined"
   :style="cssVars"
 )

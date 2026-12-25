@@ -68,6 +68,7 @@ export default {
     legal: 'Legal',
     impressum: 'Imprint',
     privacy: 'Privacy policy',
+    cookies: 'Cookie settings',
     addressLine: '{location} · founded {year}',
     rights: '© {year} {name}. All rights reserved.',
     sub: 'Strategy · Action · Card games — built in {location}.',
@@ -81,6 +82,12 @@ export default {
     decline: 'Decline',
     accept: 'Accept & continue',
     aria: '{provider} payment consent',
+  },
+  cookies: {
+    body: 'May we use Google Analytics cookies to see which games you like?',
+    decline: 'Decline',
+    accept: 'Accept',
+    aria: 'Cookies and tracking',
   },
   modals: {
     privacyTitle: 'Privacy Policy',

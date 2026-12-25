@@ -16,6 +16,7 @@
     ImpressumModal(v-if="modals.active.value === 'impressum'" @close="modals.close")
 
   ConsentBanner
+  CookieBadge
 </template>
 
 <script setup lang="ts">
@@ -29,6 +30,7 @@ import ParallaxInterlude from '@/components/ParallaxInterlude.vue'
 import PrivacyModal from '@/components/PrivacyModal.vue'
 import ImpressumModal from '@/components/ImpressumModal.vue'
 import ConsentBanner from '@/components/ConsentBanner.vue'
+import CookieBadge from '@/components/CookieBadge.vue'
 import useModals, { type ModalKey, type PrivacyVariant } from '@/use/useModals'
 
 const modals = useModals()
